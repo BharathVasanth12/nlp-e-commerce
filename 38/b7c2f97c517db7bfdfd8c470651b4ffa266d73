@@ -1,0 +1,16 @@
+ecommerceDataset.csv
+  h_5636401b2999aa 1-50464
+ecommerenceDataset.ipynb
+  h_5636401b2999aa 1-1381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38b7c2f97c517db7bfdfd8c470651b4ffa266d73",
+  "prompts": {},
+  "humans": {
+    "h_5636401b2999aa": {
+      "author": "BharathVasanth12 <Bharath.vasanthkumar@gmail.com>"
+    }
+  }
+}
